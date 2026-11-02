@@ -1,6 +1,11 @@
 Firestorm
 ============
 
+> [!WARNING]
+> **Firestorm is no longer maintained.**
+>
+> Pixelblaze has built-in sync groups that keep patterns and timers in sync across controllers on a network, which covers Firestorm's main use case. For scripted control, I recommend [pixelblaze-client](https://github.com/zranger1/pixelblaze-client) ([PyPI](https://pypi.org/project/pixelblaze-client/)).
+
 Pixelblaze Firestorm is a centralized control console for [Pixelblaze WiFi LED controllers](https://www.bhencke.com/pixelblaze).
 
 It synchronizes pattern timers and allows switching patterns across all Pixelblaze controllers on a network.
